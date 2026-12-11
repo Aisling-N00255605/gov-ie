@@ -1,0 +1,568 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gov.ie Redesign</title>
+    <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+
+    
+    <header class="bg-sage-dark text-white">
+
+        <div class="max-w-7xl mx-auto px-6 py-6 flex flex-wrap items-center justify-between gap-6">
+
+            <!-- Logo -->
+            <a href="index.html">
+                <img src="images/gov-logo.svg"
+                    alt="Gov.ie home"
+                    class="w-40">
+            </a>
+
+            <!-- Navigation -->
+            <nav aria-label="Main navigation">
+                <ul class="flex flex-wrap items-center gap-8 text-h5">
+                    <li><a href="#" class="hover:underline">News</a></li>
+                    <li><a href="#" class="hover:underline">Departments</a></li>
+                    <li><a href="#" class="hover:underline">Services</a></li>
+                    <li><a href="#" class="hover:underline">Gaeilge</a></li>
+                </ul>
+            </nav>
+
+            <!-- Display and accessibility controls -->
+            <div class="flex items-center gap-4">
+
+                <button type="button" aria-label="List view">
+                    <img src="images/list.svg" alt="" class="w-8 h-8">
+                </button>
+
+                <button type="button" aria-label="Grid view">
+                    <img src="images/grid.svg" alt="" class="w-8 h-8">
+                </button>
+
+                <button type="button" aria-label="Accessibility settings">
+                    <img src="images/settings.svg" alt="" class="w-8 h-8">
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    
+    <main class="max-w-7xl mx-auto px-6 py-12">
+
+        <!-- Smart Search -->
+        <section class="bg-panel rounded-3xl grid grid-cols-1 lg:grid-cols-3 gap-6 overflow-hidden mb-16">
+
+            <!-- Search form -->
+            <form class="lg:col-span-2 p-6 space-y-6">
+
+                <!-- I am a -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-center">
+
+                    <label for="occupation" class="text-h5 font-medium">
+                        I am a
+                    </label>
+
+                    <input type="text"
+                        id="occupation"
+                        name="occupation"
+                        placeholder="Part time worker"
+                        class="sm:col-span-2 bg-white rounded-2xl px-4 py-3 text-h5 w-full">
+
+                </div>
+
+                <!-- Information -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-center">
+
+                    <label for="information" class="text-h5 font-medium">
+                        I'm looking for information on
+                    </label>
+
+                    <input type="text"
+                        id="information"
+                        name="information"
+                        placeholder="Applying for temporary job seekers allowance"
+                        class="sm:col-span-2 bg-white rounded-2xl px-4 py-3 text-h5 w-full">
+
+                </div>
+
+                <!-- Add another field -->
+                <div class="grid grid-cols-3 gap-4 items-center">
+
+                    <span class="text-h5 font-medium">And</span>
+
+                    <button type="button"
+                            aria-label="Add another search field"
+                            class="bg-white rounded-full w-10 h-10 mx-auto">
+                        +
+                    </button>
+
+                </div>
+
+                <!-- Search information and button -->
+                <div class="flex flex-col sm:flex-row items-start justify-between gap-6">
+
+                    <div class="max-w-sm">
+                        <h4>Smart Search</h4>
+
+                        <p class="text-grey">
+                            Type or speak into our smart search to find the
+                            information you need, when you need it!
+                        </p>
+                    </div>
+
+                    <button type="submit"
+                            class="bg-sage-light rounded-full px-12 py-3 font-medium">
+                        Search
+                    </button>
+
+                </div>
+
+            </form>
+
+            <!-- Search image -->
+            <img src="images/search-image.jpg"
+                alt=""
+                class="w-full h-full object-cover rounded-3xl">
+
+        </section>
+
+        
+    <!-- Your Identity -->
+    <section class="category-section">
+
+        <!-- Left column -->
+        <div>
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Your Identity</h2>
+
+                <img src="images/identity.svg"
+                    alt=""
+                    class="w-16 h-16">
+            </div>
+
+            <!-- Service cards -->
+            <div class="space-y-6">
+
+                <!-- PPS Number -->
+                <a href="#" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>(PPS) Number</span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+
+                        <p class="text-h5">
+                            Get a Personal Public Service Number
+                        </p>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+                <!-- PSC Card -->
+                <a href="#" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>(PSC) Card</span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+
+                        <p class="text-h5">
+                            How to get a Public Service Card
+                        </p>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+                <!-- Certificates -->
+                <a href="#" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Certificates</span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+
+                        <p class="text-h5">
+                            Birth, death and marriage certificates
+                        </p>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Right column -->
+        <div class="info-panel">
+
+            <h3 class="text-center mb-5">
+                Information on Identity
+            </h3>
+
+            <p class="mb-5">
+                Find out how to apply for a PPS Number,
+                Public Services Card and official certificates.
+            </p>
+
+            <p>
+                These are important for accessing government
+                services, starting a new job, applying for
+                your first passport and enrolling in education.
+            </p>
+
+            <img src="images/identity-illustration.svg"
+                alt=""
+                class="w-40 ml-auto">
+
+        </div>
+
+    </section>
+
+
+    <!-- Money and Welfare -->
+    <section class="category-section">
+
+        <!-- Service cards -->
+        <div class="lg:order-2">
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Money and Welfare</h2>
+
+                <img src="images/money.svg"
+                    alt=""
+                    class="w-16 h-16">
+            </div>
+
+            <div class="space-y-6">
+
+                <!-- Illness Benefit -->
+                <a href="illness-benefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Illness</strong> Benefit</span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+                <!-- State Pension -->
+                <a href="#" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>State Pension</strong> (Contributory)</span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+                <!-- Free Travel Scheme -->
+                <a href="#" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Free Travel</strong> Scheme</span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Information panel -->
+        <div class="info-panel lg:order-1">
+
+            <h3 class="text-center mb-5">
+                Information on Welfare
+            </h3>
+
+            <p class="mb-5">
+                Find information about financial support available in Ireland, 
+                including illness payments, State Pensions and free public transport.
+            </p>
+
+            <p class="font-medium">
+                <p class="font-semibold">Other supports worth exploring:</p>
+                <li>Fuel Allowance – help with heating costs.</li>
+                <li>Household Benefits Package – help with energy bills and a free TV licence.</li>
+                <li>Living Alone Increase – extra financial support.</li>
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Working Support -->
+    <section class="category-section">
+
+        <!-- Left column -->
+        <div>
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Working Support</h2>
+
+                <img src="images/workingsup.svg"
+                    alt=""
+                    class="w-16 h-16">
+            </div>
+
+            <!-- Service cards -->
+            <div class="space-y-6">
+
+                <!-- Jobseeker’s Allowance -->
+                <a href="#" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Jobseeker’s <strong>Allowance</strong></span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+                <!-- Jobseeker’s Benefit -->
+                <a href="#" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Jobseeker’s <strong>Benefit</strong></span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+                <!-- Jobseeker’s Pay-Related Benefit -->
+                <a href="#" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Jobseeker's <strong>Pay-Related Benefit</strong></span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Right column -->
+        <div class="info-panel">
+
+            <h3 class="text-center mb-5">
+                Information on Working Support
+            </h3>
+
+            <p class="mb-5">
+                Discover what payments you may qualify for and what 
+                support is available to help you return to work.
+            </p>
+
+            <p class="font-medium">
+                <p class="font-semibold">Supports worth exploring:</p>
+                <li>Intreo – help with finding jobs, preparing CVs and interview training.</li>
+                <li>Back to Education Allowance – financial support while returning to education.</li>
+                <li>Back to Work Enterprise Allowance – support for starting your own business.</li>
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Becoming a Parent -->
+    <section class="category-section">
+
+        <!-- Service cards -->
+        <div class="lg:order-2">
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Becoming a Parent</h2>
+
+                <img src="images/family.svg"
+                    alt=""
+                    class="w-16 h-16">
+            </div>
+
+            <div class="space-y-6">
+
+                <!-- Child Benefit -->
+                <a href="child-benefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Child</strong> Benefit</span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+                <!-- Maternity Benefit -->
+                <a href="#" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Maternity</strong> Benefit</span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+                <!-- Paternity Benefit -->
+                <a href="#" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Paternity</strong> Benefit</span>
+
+                            <img src="images/info.svg"
+                                alt=""
+                                class="w-5 h-5">
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Information panel -->
+        <div class="info-panel lg:order-1">
+
+            <h3 class="text-center mb-5">
+                Information on Family Welfare
+            </h3>
+
+            <p class="mb-5">
+                Find information about financial support and entitlements for 
+                new and expecting parents, including Child Benefit, Maternity 
+                Benefit and Paternity Benefit.
+            </p>
+
+        <div class="flex items-start gap-4">
+            <img src="images/family-illustration.svg"
+                alt=""
+                class="w-40 ml-auto">
+
+            <p class="mb-5" pl-10>
+                Learn what support your family may  qualify for and how to apply.
+            </p>
+        </div>
+
+        </div>
+
+    </section>
+
+
+
+    </main>
+
+</body>
+</html>
