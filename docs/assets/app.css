@@ -222,8 +222,8 @@
   .mx-auto {
     margin-inline: auto;
   }
-  .mt-6 {
-    margin-top: calc(var(--spacing) * 6);
+  .mt-4 {
+    margin-top: calc(var(--spacing) * 4);
   }
   .mt-8 {
     margin-top: calc(var(--spacing) * 8);
@@ -267,9 +267,6 @@
   .aspect-video {
     aspect-ratio: var(--aspect-video);
   }
-  .h-5 {
-    height: calc(var(--spacing) * 5);
-  }
   .h-6 {
     height: calc(var(--spacing) * 6);
   }
@@ -288,9 +285,6 @@
   .h-full {
     height: 100%;
   }
-  .w-5 {
-    width: calc(var(--spacing) * 5);
-  }
   .w-6 {
     width: calc(var(--spacing) * 6);
   }
@@ -303,6 +297,12 @@
   .w-16 {
     width: calc(var(--spacing) * 16);
   }
+  .w-28 {
+    width: calc(var(--spacing) * 28);
+  }
+  .w-32 {
+    width: calc(var(--spacing) * 32);
+  }
   .w-40 {
     width: calc(var(--spacing) * 40);
   }
@@ -312,8 +312,8 @@
   .w-48 {
     width: calc(var(--spacing) * 48);
   }
-  .w-96 {
-    width: calc(var(--spacing) * 96);
+  .w-72 {
+    width: calc(var(--spacing) * 72);
   }
   .w-full {
     width: 100%;
@@ -326,6 +326,9 @@
   }
   .max-w-7xl {
     max-width: var(--container-7xl);
+  }
+  .max-w-\[90vw\] {
+    max-width: 90vw;
   }
   .max-w-sm {
     max-width: var(--container-sm);
@@ -374,6 +377,9 @@
   }
   .gap-2 {
     gap: calc(var(--spacing) * 2);
+  }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
   }
   .gap-4 {
     gap: calc(var(--spacing) * 4);
@@ -475,9 +481,6 @@
   .pl-6 {
     padding-left: calc(var(--spacing) * 6);
   }
-  .pl-10 {
-    padding-left: calc(var(--spacing) * 10);
-  }
   .text-center {
     text-align: center;
   }
@@ -564,6 +567,21 @@
     .lg\:col-span-3 {
       grid-column: span 3 / span 3;
     }
+    .lg\:mx-0 {
+      margin-inline: 0px;
+    }
+    .lg\:mt-12 {
+      margin-top: calc(var(--spacing) * 12);
+    }
+    .lg\:ml-auto {
+      margin-left: auto;
+    }
+    .lg\:w-40 {
+      width: calc(var(--spacing) * 40);
+    }
+    .lg\:w-96 {
+      width: calc(var(--spacing) * 96);
+    }
     .lg\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -573,9 +591,42 @@
     .lg\:grid-cols-5 {
       grid-template-columns: repeat(5, minmax(0, 1fr));
     }
+    .lg\:flex-row {
+      flex-direction: row;
+    }
     .lg\:justify-end {
       justify-content: flex-end;
     }
+    .lg\:gap-8 {
+      gap: calc(var(--spacing) * 8);
+    }
+    .lg\:p-6 {
+      padding: calc(var(--spacing) * 6);
+    }
+    .lg\:px-6 {
+      padding-inline: calc(var(--spacing) * 6);
+    }
+    .lg\:px-25 {
+      padding-inline: calc(var(--spacing) * 25);
+    }
+    .lg\:py-6 {
+      padding-block: calc(var(--spacing) * 6);
+    }
+    .lg\:py-10 {
+      padding-block: calc(var(--spacing) * 10);
+    }
+    .lg\:py-12 {
+      padding-block: calc(var(--spacing) * 12);
+    }
+    .lg\:pl-10 {
+      padding-left: calc(var(--spacing) * 10);
+    }
+    .lg\:text-h4 {
+      font-size: var(--text-h4);
+    }
+  }
+  [data-theme="dark"] .dark\:text-black {
+    color: var(--color-black);
   }
   [data-theme="dark"] .dark\:text-white {
     color: var(--color-white);
@@ -599,6 +650,7 @@
   --color-background: #242424;
   --color-textgrey: #9E9E9E;
   --color-link: #FFFFFF;
+  --color-important: #c8c6c6;
 }
 html[data-text-size="large"] {
   font-size: 112.5%;
@@ -662,13 +714,19 @@ html[data-text-size="extra-large"] {
 }
 @layer components {
   .category-section {
-    margin-bottom: calc(var(--spacing) * 20);
+    margin-bottom: calc(var(--spacing) * 10);
     display: grid;
     grid-template-columns: repeat(1, minmax(0, 1fr));
     align-items: flex-start;
-    gap: calc(var(--spacing) * 12);
+    gap: calc(var(--spacing) * 6);
+    @media (width >= 64rem) {
+      margin-bottom: calc(var(--spacing) * 20);
+    }
     @media (width >= 64rem) {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    @media (width >= 64rem) {
+      gap: calc(var(--spacing) * 12);
     }
   }
   .category-heading {
@@ -703,7 +761,10 @@ html[data-text-size="extra-large"] {
   .info-panel {
     border-radius: var(--radius-3xl);
     background-color: var(--color-panel);
-    padding: calc(var(--spacing) * 8);
+    padding: calc(var(--spacing) * 5);
+    @media (width >= 64rem) {
+      padding: calc(var(--spacing) * 8);
+    }
   }
   .q-card {
     border-radius: var(--radius-3xl);

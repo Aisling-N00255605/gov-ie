@@ -22,24 +22,24 @@
     
     <header class="bg-sage-dark text-white">
 
-        <div class="max-w-7xl mx-auto px-6 py-6 flex flex-wrap items-center justify-between gap-6">
+        <div class="max-w-7xl mx-auto px-4 lg:px-6 py-3 lg:py-6 flex flex-wrap items-center justify-between gap-3 lg:gap-">
 
             <!-- Logo -->
             <a href="index.html">
                 <img src="images/gov-logo.svg"
                     alt="Gov.ie home"
-                    class="w-40">
+                    class="w-28 lg:w-40">
             </a>
 
             <h2>Illness Benefit</h2>
 
             <!-- Navigation -->
             <nav aria-label="Main navigation">
-                <ul class="flex flex-wrap items-center gap-8 text-h4">
-                    <li><a href="#" class="hover:underline">News</a></li>
-                    <li><a href="#" class="hover:underline">Departments</a></li>
-                    <li><a href="#" class="hover:underline">Services</a></li>
-                    <li><a href="#" class="hover:underline">Gaeilge</a></li>
+                <ul class="flex flex-wrap items-center gap-4 lg:gap-8 text-h5 lg:text-h4">
+                    <li><a href="https://www.gov.ie/en/news/" class="hover:underline">News</a></li>
+                    <li><a href="https://www.gov.ie/en/departments/" class="hover:underline">Departments</a></li>
+                    <li><a href="https://www.gov.ie/en/services/" class="hover:underline">Services</a></li>
+                    <li><a href="https://www.gov.ie/ga/Seirbh%C3%ADs%C3%AD/" class="hover:underline">Gaeilge</a></li>
                 </ul>
             </nav>
 
@@ -47,15 +47,17 @@
             <div class="flex items-center gap-4">
 
                 <button type="button" aria-label="List view">
-                    <img src="images/list.svg" alt="" class="w-8 h-8">
+                    <img src="images/list.svg" alt="" class="w-8 h-8 dark:invert">
                 </button>
 
                 <button type="button" aria-label="Grid view">
-                    <img src="images/grid.svg" alt="" class="w-8 h-8">
+                    <img src="images/grid.svg" alt="" class="w-8 h-8 dark:invert">
                 </button>
 
                 <button type="button" aria-label="Accessibility settings">
-                    <img src="images/settings.svg" alt="" class="w-8 h-8">
+                    <a href="accessibility.html" aria-label="Accessibility settings">
+                        <img src="images/settings.svg" alt="" class="w-8 h-8 dark:invert">
+                    </a>
                 </button>
 
             </div>
@@ -81,12 +83,12 @@
 
             </div>
 
-            <div class="bg-important rounded-4xl p-4 text-grey">
+            <div class="bg-important rounded-4xl p-4 text-grey dark:text-black">
                 <!-- Important info -->
                  <div class="flex items-center gap-2 mb-2">
                     <img src="images/important.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                     <h5>IMPORTANT!!</h5>
                 </div>
@@ -244,7 +246,7 @@
 
                     <img src="images/checklist.svg"
                         alt=""
-                        class="w-10 h-10 shrink-0">
+                        class="w-10 h-10 shrink-0 dark:invert">
 
                     <div>
                         <h4>Step 1: Check if you qualify</h4>
@@ -260,7 +262,7 @@
 
                     <img src="images/doctor.svg"
                         alt=""
-                        class="w-10 h-10 shrink-0">
+                        class="w-10 h-10 shrink-0 dark:invert">
 
                     <div>
                         <h4>Step 2: Visit your doctor</h4>
@@ -276,7 +278,7 @@
 
                     <img src="images/folder.svg"
                         alt=""
-                        class="w-10 h-10 shrink-0">
+                        class="w-10 h-10 shrink-0 dark:invert">
 
                     <div>
                         <h4>Step 3: Prepare your information</h4>
@@ -292,7 +294,7 @@
 
                     <img src="images/laptop.svg"
                         alt=""
-                        class="w-10 h-10 shrink-0">
+                        class="w-10 h-10 shrink-0 dark:invert">
 
                     <div>
                         <h4>Step 4: Submit your application</h4>
@@ -308,7 +310,7 @@
 
                     <img src="images/notification.svg"
                         alt=""
-                        class="w-10 h-10 shrink-0">
+                        class="w-10 h-10 shrink-0 dark:invert">
 
                     <div>
                         <h4>Step 5: Manage your claim</h4>
@@ -340,7 +342,7 @@
             <!-- First column -->
             <nav aria-label="Government resources">
 
-                <ul class="text-h5 space-y-1">
+                <ul class="text-h5 space-y-1 dark:text-white">
                     <li><a href="https://www.gov.ie/en/archive/" class="hover:underline">Archive</a></li>
                     <li><a href="https://www.gov.ie/en/circulars/" class="hover:underline">Circulars</a></li>
                     <li><a href="https://www.gov.ie/en/consultations/" class="hover:underline">Consultations</a></li>
@@ -354,7 +356,7 @@
             <!-- Second column -->
             <nav aria-label="About Gov.ie">
 
-                <ul class="text-h5 space-y-1">
+                <ul class="text-h5 space-y-1 dark:text-white">
                     <li><a href="https://www.gov.ie/en/about-govie/" class="hover:underline">About gov.ie</a></li>
                     <li><a href="https://www.gov.ie/en/govie-team/publications/about-ai-search-on-govie/" class="hover:underline">About AI search on gov.ie</a></li>
                     <li><a href="https://www.gov.ie/en/accessibility/">Accessibility</a></li>
@@ -384,6 +386,7 @@
     </footer>
 
     
-
+<script src="assets/text-size.js" defer></script>
+<script src="assets/theme.js" defer></script>
 </body>
 </html>

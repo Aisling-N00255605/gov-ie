@@ -1,0 +1,728 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gov.ie</title>
+    <script>
+        // Set the theme before the page is painted, so there is no flash.
+        // Light is the default. If localStorage is blocked, stay light.
+        try {
+            var saved = localStorage.getItem("theme");
+            document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+        } catch (e) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
+    <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+
+    
+    <header class="bg-sage-dark text-white">
+
+        <div class="max-w-7xl mx-auto px-4 lg:px-6 py-3 lg:py-6 flex flex-wrap items-center justify-between gap-3 lg:gap-">
+
+            <!-- Logo -->
+            <a href="index.html">
+                <img src="images/gov-logo.svg"
+                    alt="Gov.ie home"
+                    class="w-28 lg:w-40">
+            </a>
+
+            <!-- Navigation -->
+            <nav aria-label="Main navigation">
+                <ul class="flex flex-wrap items-center gap-4 lg:gap-8 text-h5 lg:text-h4">
+                    <li><a href="https://www.gov.ie/en/news/" class="hover:underline">News</a></li>
+                    <li><a href="https://www.gov.ie/en/departments/" class="hover:underline">Departments</a></li>
+                    <li><a href="https://www.gov.ie/en/services/" class="hover:underline">Services</a></li>
+                    <li><a href="https://www.gov.ie/ga/Seirbh%C3%ADs%C3%AD/" class="hover:underline">Gaeilge</a></li>
+                </ul>
+            </nav>
+
+            <!-- Display and accessibility controls -->
+            <div class="flex items-center gap-4">
+
+                <button type="button" aria-label="List view">
+                    <a href="index.html" aria-label="Accessibility settings">
+                        <img src="images/list.svg" alt="" class="w-8 h-8">
+                    </a>
+                </button>
+
+                <button type="button" aria-label="Grid view">
+                    <a href="block.html" aria-label="Accessibility settings">
+                        <img src="images/grid.svg" alt="" class="w-8 h-8">
+                    </a>
+                </button>
+
+                <button type="button" aria-label="Accessibility settings">
+                    <a href="accessibility.html" aria-label="Accessibility settings">
+                        <img src="images/settings.svg" alt="" class="w-8 h-8">
+                    </a>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    
+    <main class="max-w-7xl mx-auto px-4 lg:px-6 py-6 lg:py-12">
+<!----------------- Smart Search ----------------->
+        <section class="bg-panel rounded-3xl grid grid-cols-1 lg:grid-cols-3 gap-6 overflow-hidden mb-16">
+
+            <!-- Search form -->
+            <form class="lg:col-span-2 p-6 space-y-6">
+
+                <!-- I am a -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-center">
+
+                    <label for="occupation" class="text-h5 font-medium">
+                        I am a
+                    </label>
+
+                    <input type="text"
+                        id="occupation"
+                        name="occupation"
+                        placeholder="Part time worker"
+                        class="sm:col-span-2 bg-white rounded-2xl px-4 py-3 text-h5 text-black w-full">
+
+                </div>
+
+                <!-- Information -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-center">
+
+                    <label for="information" class="text-h5 font-medium">
+                        I'm looking for information on
+                    </label>
+
+                    <input type="text"
+                        id="information"
+                        name="information"
+                        placeholder="Applying for temporary job seekers allowance"
+                        class="sm:col-span-2 bg-white rounded-2xl px-4 py-3 text-h5 text-black w-full">
+
+                </div>
+
+                <!-- Add another field -->
+                <div class="grid grid-cols-3 gap-4 items-center">
+
+                    <span class="text-h5 font-medium">And</span>
+
+                    <button type="button"
+                            aria-label="Add another search field"
+                            class="bg-white rounded-full w-10 h-10 text-black mx-auto">
+                        +
+                    </button>
+
+                </div>
+
+                <!-- Search information and button -->
+                <div class="flex flex-col sm:flex-row items-start justify-between gap-6">
+
+                    <div class="max-w-sm">
+                        <h4>Smart Search</h4>
+
+                        <p class="text-grey">
+                            Type or speak into our smart search to find the
+                            information you need, when you need it!
+                        </p>
+                    </div>
+
+                    <button type="submit"
+                            class="bg-sage-light rounded-full px-12 py-3 font-medium">
+                        Search
+                    </button>
+
+                </div>
+
+            </form>
+
+            <!-- Search image -->
+            <img src="images/search-image.jpg"
+                alt=""
+                class="w-full h-full object-cover rounded-3xl dark:grayscale">
+
+        </section>
+
+<!----------------- Your Identity ----------------->       
+    <section class="category-section">
+
+        <!-- Left column -->
+        <div>
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Your Identity</h2>
+
+                <img src="images/identity.svg"
+                    alt=""
+                    class="w-16 h-16 dark:invert">
+            </div>
+
+            <!-- Service cards -->
+            <div class="space-y-6">
+
+    <!-- PPS Number -->
+                <a href="pps.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>(PPS)</strong> Number</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- PSC Card -->
+                <a href="pps.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>(PSC)</strong> Card</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Certificates -->
+                <a href="pps.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Certificates</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+            </div>
+        </div>
+        
+<!----------------- Money and Welfare ----------------->
+        <!-- Service cards -->
+        <div class="lg:order-2">
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Money and Welfare</h2>
+
+                <img src="images/money.svg"
+                    alt=""
+                    class="w-16 h-16 dark:invert">
+            </div>
+
+            <div class="space-y-6">
+
+    <!-- Illness Benefit -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Illness</strong> Benefit</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                </a>
+
+    <!-- State Pension -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>State Pension</strong> (Contributory)</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Free Travel Scheme -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Free Travel</strong> Scheme</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+<!----------------- Working Support ----------------->
+    <section class="category-section">
+
+        <!-- Left column -->
+        <div>
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Working Support</h2>
+
+                <img src="images/workingsup.svg"
+                    alt=""
+                    class="w-16 h-16 dark:invert">
+            </div>
+
+    <!-- Service cards -->
+            <div class="space-y-6">
+
+                <!-- Jobseeker’s Allowance -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Jobseeker’s <strong>Allowance</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Jobseeker’s Benefit -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Jobseeker’s <strong>Benefit</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Jobseeker’s Pay-Related Benefit -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Jobseeker's <strong>Pay-Related Benefit</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+            </div>
+        </div>
+
+<!----------------- Becoming a Parent ----------------->
+        <!-- Service cards -->
+        <div class="lg:order-2">
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Becoming a Parent</h2>
+
+                <img src="images/family.svg"
+                    alt=""
+                    class="w-16 h-16 dark:invert">
+            </div>
+
+            <div class="space-y-6">
+
+    <!-- Child Benefit -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Child</strong> Benefit</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Maternity Benefit -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Maternity</strong> Benefit</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Paternity Benefit -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Paternity</strong> Benefit</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+<!----------------- Education ----------------->
+    <section class="category-section">
+
+        <!-- Left column -->
+        <div>
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Education</h2>
+
+                <img src="images/education.svg"
+                    alt=""
+                    class="w-16 h-16 dark:invert">
+            </div>
+
+            <!-- Service cards -->
+            <div class="space-y-6">
+
+    <!-- eCollege -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Free online courses with <strong>eCollege</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- School Allowance -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Back to <strong>School Clothing</strong> Allowance</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Find a School -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Find a School</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+            </div>
+        </div>
+
+<!----------------- Home and Property ----------------->
+        <!-- Service cards -->
+        <div class="lg:order-2">
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Home and Property</h2>
+
+                <img src="images/home.svg"
+                    alt=""
+                    class="w-16 h-16 dark:invert">
+            </div>
+
+            <div class="space-y-6">
+
+    <!-- Find an Eircode -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Find an <strong>Eircode</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Local Property Tax -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Local <strong>Property Tax</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Vacant Property Refurbishment Grant -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Vacant Property <strong>Refurbishment Grant</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+<!----------------- Additional assistance ----------------->
+    <section class="category-section">
+
+        <!-- Left column -->
+        <div>
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Additional assistance</h2>
+
+                <img src="images/assistance.svg"
+                    alt=""
+                    class="w-16 h-16 dark:invert">
+            </div>
+
+    <!-- Service cards -->
+            <div class="space-y-6">
+
+                <!-- working Family Payment (WFP) -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>working Family Payment <strong>(WFP)</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Disability Allowance -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Disability</strong> Allowance</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Carer’s Allowance -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span><strong>Carer’s</strong> Allowance</span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+            </div>
+        </div>
+
+<!----------------- Finding public services ----------------->
+        <!-- Service cards -->
+        <div class="lg:order-2">
+
+            <!-- Category heading -->
+            <div class="category-heading">
+                <h2>Finding Public Services</h2>
+
+                <img src="images/public-services.svg"
+                    alt=""
+                    class="w-16 h-16 dark:invert">
+            </div>
+
+            <div class="space-y-6">
+
+    <!-- Find your local motor tax office -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Find your local <strong>motor tax office</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- Find your local Intreo Centre -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>Find your local <strong>Intreo Centre</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+    <!-- How to sign up for MyGovID -->
+                <a href="illnessbenefit.html" class="service-card">
+
+                    <div>
+                        <div class="service-title">
+                            <span>How to sign up for <strong>MyGovID</strong></span>
+                        </div>
+                    </div>
+
+                    <img src="images/arrow.svg"
+                        alt=""
+                        class="w-6 h-6 dark:invert">
+
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-sage-light w-full text-footer-text">
+
+        <div class="max-w-7xl mx-auto px-4 lg:px-25 py-6 lg:py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+
+            <!-- First column -->
+            <nav aria-label="Government resources">
+
+                <ul class="text-h5 space-y-1 dark:text-white">
+                    <li><a href="https://www.gov.ie/en/archive/" class="hover:underline">Archive</a></li>
+                    <li><a href="https://www.gov.ie/en/circulars/" class="hover:underline">Circulars</a></li>
+                    <li><a href="https://www.gov.ie/en/consultations/" class="hover:underline">Consultations</a></li>
+                    <li><a href="https://www.gov.ie/en/directory/" class="hover:underline">Directory</a></li>
+                    <li><a href="https://www.gov.ie/en/policies/" class="hover:underline">Policies</a></li>
+                    <li><a href="https://www.gov.ie/en/publications/" class="hover:underline">Publications</a></li>
+                </ul>
+
+            </nav>
+
+            <!-- Second column -->
+            <nav aria-label="About Gov.ie">
+
+                <ul class="text-h5 space-y-1 dark:text-white">
+                    <li><a href="https://www.gov.ie/en/about-govie/" class="hover:underline">About gov.ie</a></li>
+                    <li><a href="https://www.gov.ie/en/govie-team/publications/about-ai-search-on-govie/" class="hover:underline">About AI search on gov.ie</a></li>
+                    <li><a href="https://www.gov.ie/en/accessibility/">Accessibility</a></li>
+                    <li><a href="https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/organisation-information/latest-financial-accounts/" class="hover:underline">Latest Financial accounts</a></li>
+                    <li><a href="https://www.gov.ie/en/privacy-policy/" class="hover:underline">Privacy policy</a></li>
+                    <li><a href="https://www.gov.ie/en/govie-team/campaigns/who-does-what/" class="hover:underline">Who Does What</a></li>
+                </ul>
+
+            </nav>
+
+            <!-- Footer logo -->
+            <div class="flex items-end lg:justify-end lg:col-span-3 ">
+
+                <a href="index.html">
+                    <img src="images/gov-logo.svg"
+                         alt="Gov.ie home"
+                         class="w-48">
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom green strip -->
+        <div class="bg-sage-dark h-20 w-full"></div>
+
+    </footer>
+
+<script src="assets/text-size.js" defer></script>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>
