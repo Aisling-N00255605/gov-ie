@@ -4,7 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gov.ie Redesign</title>
+    <title>Gov.ie</title>
+    <script>
+        // Set the theme before the page is painted, so there is no flash.
+        // Light is the default. If localStorage is blocked, stay light.
+        try {
+            var saved = localStorage.getItem("theme");
+            document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+        } catch (e) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
     <link rel="stylesheet" href="assets/app.css">
 </head>
 <body>
@@ -43,7 +53,9 @@
                 </button>
 
                 <button type="button" aria-label="Accessibility settings">
-                    <img src="images/settings.svg" alt="" class="w-8 h-8">
+                    <a href="accessibility.html" aria-label="Accessibility settings">
+                        <img src="images/settings.svg" alt="" class="w-8 h-8">
+                    </a>
                 </button>
 
             </div>
@@ -55,8 +67,7 @@
 
     
     <main class="max-w-7xl mx-auto px-6 py-12">
-
-        <!-- Smart Search -->
+<!----------------- Smart Search ----------------->
         <section class="bg-panel rounded-3xl grid grid-cols-1 lg:grid-cols-3 gap-6 overflow-hidden mb-16">
 
             <!-- Search form -->
@@ -73,7 +84,7 @@
                         id="occupation"
                         name="occupation"
                         placeholder="Part time worker"
-                        class="sm:col-span-2 bg-white rounded-2xl px-4 py-3 text-h5 w-full">
+                        class="sm:col-span-2 bg-white rounded-2xl px-4 py-3 text-h5 text-black w-full">
 
                 </div>
 
@@ -88,7 +99,7 @@
                         id="information"
                         name="information"
                         placeholder="Applying for temporary job seekers allowance"
-                        class="sm:col-span-2 bg-white rounded-2xl px-4 py-3 text-h5 w-full">
+                        class="sm:col-span-2 bg-white rounded-2xl px-4 py-3 text-h5 text-black w-full">
 
                 </div>
 
@@ -99,7 +110,7 @@
 
                     <button type="button"
                             aria-label="Add another search field"
-                            class="bg-white rounded-full w-10 h-10 mx-auto">
+                            class="bg-white rounded-full w-10 h-10 text-black mx-auto">
                         +
                     </button>
 
@@ -129,12 +140,11 @@
             <!-- Search image -->
             <img src="images/search-image.jpg"
                 alt=""
-                class="w-full h-full object-cover rounded-3xl">
+                class="w-full h-full object-cover rounded-3xl dark:grayscale">
 
         </section>
 
-        
-    <!-- Your Identity -->
+<!----------------- Your Identity ----------------->       
     <section class="category-section">
 
         <!-- Left column -->
@@ -146,14 +156,14 @@
 
                 <img src="images/identity.svg"
                     alt=""
-                    class="w-16 h-16">
+                    class="w-16 h-16 dark:invert">
             </div>
 
             <!-- Service cards -->
             <div class="space-y-6">
 
-                <!-- PPS Number -->
-                <a href="#" class="service-card">
+    <!-- PPS Number -->
+                <a href="pps.html" class="service-card">
 
                     <div>
                         <div class="service-title">
@@ -161,7 +171,7 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
 
                         <p class="text-h5">
@@ -171,11 +181,11 @@
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- PSC Card -->
+    <!-- PSC Card -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -184,7 +194,7 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
 
                         <p class="text-h5">
@@ -194,11 +204,11 @@
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Certificates -->
+    <!-- Certificates -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -207,7 +217,7 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
 
                         <p class="text-h5">
@@ -217,7 +227,7 @@
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
@@ -225,7 +235,7 @@
 
         </div>
 
-        <!-- Right column -->
+    <!-- Information panel -->
         <div class="info-panel">
 
             <h3 class="text-center mb-5">
@@ -248,14 +258,14 @@
 
                 <img src="images/identity-illustration.svg"
                     alt=""
-                    class="w-40 ml-auto">
+                    class="w-40 ml-auto dark:grayscale">
             </div>
 
         </div>
     </section>
 
 
-    <!-- Money and Welfare -->
+<!----------------- Money and Welfare ----------------->
     <section class="category-section">
 
         <!-- Service cards -->
@@ -267,12 +277,12 @@
 
                 <img src="images/money.svg"
                     alt=""
-                    class="w-16 h-16">
+                    class="w-16 h-16 dark:invert">
             </div>
 
             <div class="space-y-6">
 
-                <!-- Illness Benefit -->
+    <!-- Illness Benefit -->
                 <a href="illnessbenefit.html" class="service-card">
 
                     <div>
@@ -281,7 +291,7 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
@@ -291,7 +301,7 @@
 
                 </a>
 
-                <!-- State Pension -->
+    <!-- State Pension -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -300,17 +310,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Free Travel Scheme -->
+    <!-- Free Travel Scheme -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -319,13 +329,13 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
@@ -333,7 +343,7 @@
 
         </div>
 
-        <!-- Information panel -->
+    <!-- Information panel -->
         <div class="info-panel lg:order-1">
 
             <h3 class="text-center mb-5">
@@ -356,7 +366,7 @@
     </section>
 
 
-    <!-- Working Support -->
+<!----------------- Working Support ----------------->
     <section class="category-section">
 
         <!-- Left column -->
@@ -368,10 +378,10 @@
 
                 <img src="images/workingsup.svg"
                     alt=""
-                    class="w-16 h-16">
+                    class="w-16 h-16 dark:invert">
             </div>
 
-            <!-- Service cards -->
+    <!-- Service cards -->
             <div class="space-y-6">
 
                 <!-- Jobseeker’s Allowance -->
@@ -383,17 +393,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Jobseeker’s Benefit -->
+    <!-- Jobseeker’s Benefit -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -402,17 +412,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Jobseeker’s Pay-Related Benefit -->
+    <!-- Jobseeker’s Pay-Related Benefit -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -421,13 +431,13 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
@@ -435,7 +445,7 @@
 
         </div>
 
-        <!-- Right column -->
+    <!-- Information panel -->
         <div class="info-panel">
 
             <h3 class="text-center mb-5">
@@ -458,7 +468,7 @@
     </section>
 
 
-    <!-- Becoming a Parent -->
+<!----------------- Becoming a Parent ----------------->
     <section class="category-section">
 
         <!-- Service cards -->
@@ -470,12 +480,12 @@
 
                 <img src="images/family.svg"
                     alt=""
-                    class="w-16 h-16">
+                    class="w-16 h-16 dark:invert">
             </div>
 
             <div class="space-y-6">
 
-                <!-- Child Benefit -->
+    <!-- Child Benefit -->
                 <a href="child-benefit.html" class="service-card">
 
                     <div>
@@ -484,17 +494,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Maternity Benefit -->
+    <!-- Maternity Benefit -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -503,17 +513,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Paternity Benefit -->
+    <!-- Paternity Benefit -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -522,13 +532,13 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
@@ -536,7 +546,7 @@
 
         </div>
 
-        <!-- Information panel -->
+    <!-- Information panel -->
         <div class="info-panel lg:order-1">
 
             <h3 class="text-center mb-5">
@@ -552,7 +562,7 @@
             <div class="flex items-start">
                 <img src="images/family-illustration.svg"
                     alt=""
-                    class="w-40 ml-auto">
+                    class="w-40 ml-auto dark:grayscale">
 
                 <div class="flex-1">
                     <p class="mb-5 pl-10">
@@ -565,7 +575,7 @@
     </section>
 
 
-    <!-- Education -->
+<!----------------- Education ----------------->
     <section class="category-section">
 
         <!-- Left column -->
@@ -577,13 +587,13 @@
 
                 <img src="images/education.svg"
                     alt=""
-                    class="w-16 h-16">
+                    class="w-16 h-16 dark:invert">
             </div>
 
             <!-- Service cards -->
             <div class="space-y-6">
 
-                <!-- eCollege -->
+    <!-- eCollege -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -592,17 +602,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- School Allowance -->
+    <!-- School Allowance -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -611,17 +621,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Find a School -->
+    <!-- Find a School -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -630,13 +640,13 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
@@ -644,7 +654,7 @@
 
         </div>
 
-        <!-- Right column -->
+    <!-- Information panel -->
         <div class="info-panel">
 
             <h3 class="text-center mb-5">
@@ -668,12 +678,12 @@
 
             <img src="images/education-illustration.svg"
                 alt=""
-                class="w-45 ml-auto">
+                class="w-45 ml-auto dark:grayscale">
             </div>
         </div>
     </section>
 
-    <!-- Home and Property -->
+<!----------------- Home and Property ----------------->
     <section class="category-section">
 
         <!-- Service cards -->
@@ -685,12 +695,12 @@
 
                 <img src="images/home.svg"
                     alt=""
-                    class="w-16 h-16">
+                    class="w-16 h-16 dark:invert">
             </div>
 
             <div class="space-y-6">
 
-                <!-- Find an Eircode -->
+    <!-- Find an Eircode -->
                 <a href="find-eircode.html" class="service-card">
 
                     <div>
@@ -699,17 +709,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Local Property Tax -->
+    <!-- Local Property Tax -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -718,17 +728,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Vacant Property Refurbishment Grant -->
+    <!-- Vacant Property Refurbishment Grant -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -737,13 +747,13 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
@@ -751,7 +761,7 @@
 
         </div>
 
-        <!-- Information panel -->
+    <!-- Information panel -->
         <div class="info-panel lg:order-1">
 
             <h3 class="text-center mb-5">
@@ -774,7 +784,7 @@
     </section>
 
 
-    <!-- Additional assistance -->
+<!----------------- Additional assistance ----------------->
     <section class="category-section">
 
         <!-- Left column -->
@@ -786,10 +796,10 @@
 
                 <img src="images/assistance.svg"
                     alt=""
-                    class="w-16 h-16">
+                    class="w-16 h-16 dark:invert">
             </div>
 
-            <!-- Service cards -->
+    <!-- Service cards -->
             <div class="space-y-6">
 
                 <!-- working Family Payment (WFP) -->
@@ -801,17 +811,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Disability Allowance -->
+    <!-- Disability Allowance -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -820,17 +830,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Carer’s Allowance -->
+    <!-- Carer’s Allowance -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -839,13 +849,13 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
@@ -853,7 +863,7 @@
 
         </div>
 
-        <!-- Right column -->
+    <!-- Information panel -->
         <div class="info-panel">
 
             <h3 class="text-center mb-5">
@@ -877,12 +887,12 @@
 
             <img src="images/assistance-illustration.svg"
                 alt=""
-                class="w-40 ml-auto">
+                class="w-40 ml-auto dark:grayscale">
             </div>
         </div>
     </section>
 
-    <!-- Finding public services -->
+<!----------------- Finding public services ----------------->
     <section class="category-section">
 
         <!-- Service cards -->
@@ -894,12 +904,12 @@
 
                 <img src="images/public-services.svg"
                     alt=""
-                    class="w-16 h-16">
+                    class="w-16 h-16 dark:invert">
             </div>
 
             <div class="space-y-6">
 
-                <!-- Find your local motor tax office -->
+    <!-- Find your local motor tax office -->
                 <a href="find-motor-tax-office.html" class="service-card">
 
                     <div>
@@ -908,17 +918,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- Find your local Intreo Centre -->
+    <!-- Find your local Intreo Centre -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -927,17 +937,17 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
-                <!-- How to sign up for MyGovID -->
+    <!-- How to sign up for MyGovID -->
                 <a href="#" class="service-card">
 
                     <div>
@@ -946,13 +956,13 @@
 
                             <img src="images/info.svg"
                                 alt=""
-                                class="w-5 h-5">
+                                class="w-5 h-5 dark:invert">
                         </div>
                     </div>
 
                     <img src="images/arrow.svg"
                         alt=""
-                        class="w-6 h-6">
+                        class="w-6 h-6 dark:invert">
 
                 </a>
 
@@ -960,7 +970,7 @@
 
         </div>
 
-        <!-- Information panel -->
+    <!-- Information panel -->
         <div class="info-panel lg:order-1">
 
             <h3 class="text-center mb-5">
@@ -989,7 +999,7 @@
             <!-- First column -->
             <nav aria-label="Government resources">
 
-                <ul class="text-h5 space-y-1">
+                <ul class="text-h5 space-y-1 dark:text-white">
                     <li><a href="https://www.gov.ie/en/archive/" class="hover:underline">Archive</a></li>
                     <li><a href="https://www.gov.ie/en/circulars/" class="hover:underline">Circulars</a></li>
                     <li><a href="https://www.gov.ie/en/consultations/" class="hover:underline">Consultations</a></li>
@@ -1003,7 +1013,7 @@
             <!-- Second column -->
             <nav aria-label="About Gov.ie">
 
-                <ul class="text-h5 space-y-1">
+                <ul class="text-h5 space-y-1 dark:text-white">
                     <li><a href="https://www.gov.ie/en/about-govie/" class="hover:underline">About gov.ie</a></li>
                     <li><a href="https://www.gov.ie/en/govie-team/publications/about-ai-search-on-govie/" class="hover:underline">About AI search on gov.ie</a></li>
                     <li><a href="https://www.gov.ie/en/accessibility/">Accessibility</a></li>
@@ -1032,7 +1042,7 @@
 
     </footer>
 
-    
-
+<script src="assets/text-size.js" defer></script>
+<script src="assets/theme.js" defer></script>
 </body>
 </html>

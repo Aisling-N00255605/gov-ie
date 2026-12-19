@@ -1,9 +1,10 @@
 
 @import "tailwindcss";
+@custom-variant dark ([data-theme="dark"] &);
 
 @theme {
     /* Colour palette */
-    --color-sage-dark: #6B7F6E;
+    --color-sage-dark: #5B6E5E;
     --color-sage-light: #A7B8A7;
     --color-card: #E3ECEB;
     --color-panel: #EBEDE9;
@@ -11,7 +12,10 @@
     --color-yellow: #FFCB6B;
     --color-black: #000000;
     --color-white: #FFFFFF;
-    --color-footer-text: #5E5C5C;
+    --color-footer-text: #333333;
+    --color-important: #F0FBEA;
+    --color-background: #FFFFFF;
+    --color-link: #000000;
 
     /* Typography */
     --text-h1: 3rem;
@@ -26,9 +30,29 @@
     --tracking-body: 0.005em;
 }
 
+[data-theme="dark"] {
+    --color-sage-dark: #424242;
+    --color-sage-light: #616161;
+    --color-card: #595959;
+    --color-panel: #595959;
+    --color-grey: #FFFFFF;
+    --color-yellow: #000000;
+    --color-background: #242424;
+    --color-textgrey: #9E9E9E;
+    --color-link: #FFFFFF;
+}
+
+html[data-text-size="large"] {
+    font-size: 112.5%;
+}
+
+html[data-text-size="extra-large"] {
+    font-size: 125%;
+}
+
 @layer base {
     body {
-        @apply bg-white text-black text-body leading-body tracking-body;
+        @apply bg-background text-black dark:text-white text-body leading-body tracking-body;
     }
 
     h1 {
@@ -53,6 +77,20 @@
 
     h6 {
         @apply text-h6 font-normal;
+    }
+
+     :focus-visible {
+        outline: 3px solid var(--color-link);
+        outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        }
     }
 }
 
@@ -81,6 +119,18 @@
 
     .info-panel {
         @apply bg-panel rounded-3xl p-8;
+    }
+
+    .q-card {
+        @apply bg-card rounded-3xl px-6 py-4;
+    }
+
+    .q-question {
+        @apply flex items-center justify-between gap-4 cursor-pointer text-h5 list-none;
+    }
+
+    .q-answer {
+        @apply text-h5 mt-4;
     }
 
 }

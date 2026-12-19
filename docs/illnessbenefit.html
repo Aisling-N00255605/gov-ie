@@ -4,7 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gov.ie Redesign</title>
+    <title>Gov.ie</title>
+    <script>
+        // Set the theme before the page is painted, so there is no flash.
+        // Light is the default. If localStorage is blocked, stay light.
+        try {
+            var saved = localStorage.getItem("theme");
+            document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+        } catch (e) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
     <link rel="stylesheet" href="assets/app.css">
 </head>
 <body>
@@ -57,8 +67,269 @@
 
     
     <main class="max-w-6xl mx-auto px-6 py-12">
-        <h1>Illness Benefit</h1>
+<!----------------- Title and Info ----------------->
+        <section class="grid grid-cols-1 lg:grid-cols-2 items-center gap-8 mb-12">
+            <div>
+                <!-- Title and dates -->
+                <h1>Illness Benefit</h1>
 
+                <div class="text-h6">
+                    <p><strong>From:</strong> Department of Social Protection</p>
+                    <p><strong>Published on:</strong> 16 June 2020</p>
+                    <p><strong>Last updated on:</strong> 7 October 2026</p>
+                </div>
+
+            </div>
+
+            <div class="bg-important rounded-4xl p-4 text-grey">
+                <!-- Important info -->
+                 <div class="flex items-center gap-2 mb-2">
+                    <img src="images/important.svg"
+                        alt=""
+                        class="w-6 h-6">
+
+                    <h5>IMPORTANT!!</h5>
+                </div>
+
+                <p class="text-h6"> Apply within 6 weeks of becoming ill. </p>
+                <p class="text-h6"> You must be certified as unfit for work by your doctor to qualify for Illness Benefit.</p>
+            </div>
+        </section>
+
+<!----------------- What is Illness Benefit? ----------------->
+        <section>
+            <h2>What is Illness Benefit?</h2>
+            <p>
+                Illness Benefit is a weekly payment to support 
+                you if you are temporarily unable to work due
+                to illness. 
+                <strong>Your illness must be certified by a doctor.</strong>
+            </p>
+
+            <br>
+
+            <h3 class="text-body font-bold">How often it is paid</h3>
+            <p>
+                Illness Benefit is paid weekly. It can be paid
+                Monday to Saturday depending on when the claim
+                is registered and the first day of your illness.
+                Your first payment may not be for a full week.
+            </p>
+        </section>
+
+<!----------------- Questions often asked ----------------->
+        <section class="mt-12 mb-20">
+            <h3 class="text-center mb-6"> Questions often asked: </h3>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+    <!-- Question 1 -->
+            <details class="q-card group">
+
+                <summary class="q-question"> What if I can't apply online?
+                    <span class="text-h4 group-open:hidden">+</span>
+                    <span class="text-h4 hidden group-open:inline">−</span>
+                </summary>
+
+                <div class="q-answer">
+                    <p class="mb-6"> Don’t worry you can apply other ways! <br>
+                    You can request a <strong class="font-semibold">IB1 application form</strong> 
+                    from your <strong class="font-semibold">doctor</strong>, call 0818 928 400 or 
+                    email illnessbenefit@welfare.ie.</p>
+                </div>
+
+            </details>
+
+    <!-- Question 2 -->
+            <details class="q-card group">
+
+                <summary class="q-question"> How to close your claim?
+                    <span class="text-h4 group-open:hidden">+</span>
+                    <span class="text-h4 hidden group-open:inline">−</span>
+                </summary>
+
+                <div class="q-answer">
+                    <p class="mb-6"> You must notify the department when you are 
+                    fit to return to work. Either through MyWelfare or contact the department 
+                    <strong class="font-semibold">call</strong> 0818 928 400 or
+                    <strong class="font-semibold">email</strong> illnessbenefit@welfare.ie. <br>
+                    Your doctor needs to mark your last Certificate of Incapacity for Work.</p>
+                </div>
+
+            </details>
+
+
+    <!-- Question 3 -->
+            <details class="q-card group">
+
+                <summary class="q-question"> How to qualify?
+                    <span class="text-h4 group-open:hidden">+</span>
+                    <span class="text-h4 hidden group-open:inline">−</span>
+                </summary>
+
+                <div class="q-answer">
+                    <p class="mb-6"> To qualify for Illness Benefit, you must meet conditions related to:
+                        <li><strong class="font-semibold">Age:</strong> You must be under pensionable age. This is currently 66.</li> 
+                        <li><strong class="font-semibold">Social Insurance (PRSI) contributions:</strong> You must have made sufficient PRSI contributions.</li> 
+                    </p>
+                </div>
+
+            </details>
+
+
+    <!-- Question 4 -->
+            <details class="q-card group">
+
+                <summary class="q-question"> What is the rates of payment?
+                    <span class="text-h4 group-open:hidden">+</span>
+                    <span class="text-h4 hidden group-open:inline">−</span>
+                </summary>
+
+                <div class="q-answer">
+                    <p class="mb-6"> There are four weekly payment rates, ranging from
+                    <strong class="font-semibold">€114 to €254,</strong> 
+                    depending on your average weekly earnings. <br>
+                    You may receive an extra payment if you have a dependent adult.</p>
+                </div>
+
+            </details>
+
+
+    <!-- Question 5 -->
+            <details class="q-card group">
+
+                <summary class="q-question"> Video guide to the online claim review
+                    <span class="text-h4 group-open:hidden">+</span>
+                    <span class="text-h4 hidden group-open:inline">−</span>
+                </summary>
+
+                <div class="q-answer">
+                    <p class="mb-6"> Using the MyWelfare site:</p>
+
+                    <iframe class="w-full aspect-video"
+                    src="https://www.youtube.com/embed/KaoorweYdnI">
+                    </iframe>
+                </div>
+
+            </details>
+
+
+    <!-- Question 6 -->
+            <details class="q-card group">
+
+                <summary class="q-question"> Video guide to online application
+                    <span class="text-h4 group-open:hidden">+</span>
+                    <span class="text-h4 hidden group-open:inline">−</span>
+                </summary>
+
+                <div class="q-answer">
+                    <p class="mb-6"> With a verified MyGovID account:</p>
+
+                    <iframe class="w-full aspect-video"
+                    src="https://www.youtube.com/embed/RAdGXwn9pws">
+                    </iframe>
+                </div>
+
+            </details>
+            </div>
+        </section>
+
+<!----------------- How to apply ----------------->
+        <section class="bg-panel rounded-3xl p-8 mb-20">
+            <h3 class="text-center mb-6"> How to apply for the Illness Benefit </h3>
+
+            <div class="space-y-6 max-w-2xl mx-auto">
+
+    <!-- Step 1 -->
+                <div class="flex items-start gap-10">
+
+                    <img src="images/checklist.svg"
+                        alt=""
+                        class="w-10 h-10 shrink-0">
+
+                    <div>
+                        <h4>Step 1: Check if you qualify</h4>
+
+                        <p class="text-h5">
+                            Check your age, PRSI contributions and sick leave entitlement.
+                        </p>
+                    </div>
+                </div>
+                
+    <!-- Step 2 -->
+                <div class="flex items-start gap-10">
+
+                    <img src="images/doctor.svg"
+                        alt=""
+                        class="w-10 h-10 shrink-0">
+
+                    <div>
+                        <h4>Step 2: Visit your doctor</h4>
+
+                        <p class="text-h5">
+                            Ask your doctor for a Certificate of Incapacity for Work. Your doctor can send this electronically.
+                        </p>
+                    </div>
+                </div>
+
+    <!-- Step 3 -->
+                <div class="flex items-start gap-10">
+
+                    <img src="images/folder.svg"
+                        alt=""
+                        class="w-10 h-10 shrink-0">
+
+                    <div>
+                        <h4>Step 3: Prepare your information</h4>
+
+                        <p class="text-h5">
+                            Have your medical certificate details, first date of illness and payment details ready.
+                        </p>
+                    </div>
+                </div>
+                
+    <!-- Step 4 -->
+                <div class="flex items-start gap-10">
+
+                    <img src="images/laptop.svg"
+                        alt=""
+                        class="w-10 h-10 shrink-0">
+
+                    <div>
+                        <h4>Step 4: Submit your application</h4>
+
+                        <p class="text-h5">
+                            Apply through MyWelfare using a verified MyGovID account, or request an IB1 paper form.
+                        </p>
+                    </div>
+                </div>
+                
+    <!-- Step 5 -->
+                <div class="flex items-start gap-10">
+
+                    <img src="images/notification.svg"
+                        alt=""
+                        class="w-10 h-10 shrink-0">
+
+                    <div>
+                        <h4>Step 5: Manage your claim</h4>
+
+                        <p class="text-h5">
+                            Notify the Department of Social Protection when you are ready to return to work.
+                        </p>
+                    </div>
+                </div>
+
+    <!-- MyWelfare button -->
+                <div class="flex justify-center mt-8">
+                    <a href="https://services.mywelfare.ie/en/topics/health-disability-illness/illness-benefit/"
+                    class="bg-sage-light rounded-2xl px-12 py-3 font-medium hover:underline">
+                        Go to MyWelfare
+                    </a>
+                </div>
+
+            </div>
+        </section>
+        
     </main>
 
     <!-- Footer -->
