@@ -6,8 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gov.ie</title>
     <script>
-        // Set the theme before the page is painted, so there is no flash.
-        // Light is the default. If localStorage is blocked, stay light.
         try {
             var saved = localStorage.getItem("theme");
             document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
